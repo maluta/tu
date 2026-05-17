@@ -1,0 +1,38 @@
+[package]
+name = "tu"
+version = "0.1.0"
+edition = "2024"
+rust-version = "1.85"
+description = "A du-style CLI for estimating LLM token usage for files and directories"
+license = "MIT"
+readme = "README.md"
+keywords = ["tokens", "llm", "cli", "openai", "gemini"]
+categories = ["command-line-utilities", "development-tools"]
+include = [
+    "src/**/*",
+    "Cargo.toml",
+    "Cargo.lock",
+    "README.md",
+    "LICENSE",
+    "CONTRIBUTING.md",
+    "SECURITY.md",
+    "CODE_OF_CONDUCT.md",
+]
+
+[dependencies]
+anyhow = "1"
+base64 = "0.22"
+calamine = "0.31"
+chardetng = "0.1"
+clap = { version = "4.5", features = ["derive"] }
+encoding_rs = "0.8"
+image = { version = "0.25", default-features = false, features = ["bmp", "gif", "jpeg", "png", "tiff", "webp"] }
+lopdf = "0.36"
+reqwest = { version = "0.12", default-features = false, features = ["blocking", "json", "rustls-tls"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+tiktoken-rs = "0.11"
+
+[dev-dependencies]
+mockito = "1"
+tempfile = "3"
